@@ -78,7 +78,7 @@ function DefinePhase() {
   return (
      <div>
 
-    <div className="py-10 px-4 sm:px-10">
+    <div className="py-10 px-8 sm:px-10">
         <h1 className="text-3xl  font-medium flex gap-3 items-center justify-center">
             Define <span className="text-lime-600">Phase</span> </h1>
             <div className="flex gap-3 mt-10">

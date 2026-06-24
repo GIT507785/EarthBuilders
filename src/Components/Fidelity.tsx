@@ -53,7 +53,7 @@ const Fidelity = () => {
             <h1 className='font-medium text-2xl'>Colors Used</h1>
            </div>  
 
-           <div className='flex  gap-10  sm:px-10 items-center justify-center sm:ml-30 sm:flex-row flex-col'>
+           <div className='grid gap-10  sm:px-10 items-center justify-center sm:ml-30 sm:grid-cols-5 grid-cols-2'>
              <div className='mt-15'>
               <div className="w-32 h-32 bg-[#538576] rounded-[42%_58%_52%_48%/45%_40%_60%_55%]"></div>
                 <p className='font-bold mt-2'>Primary Color</p>

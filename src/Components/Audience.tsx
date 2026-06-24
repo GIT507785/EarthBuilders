@@ -105,7 +105,7 @@ const Audience = () => {
             </div>
                
 
-                <div className="grid grid-cols-1 md:grid-cols-3 xl:grid-cols-5 gap-10 px-5 sm:px-10 lg:px-20 mt-20">
+                <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-10 px-5 sm:px-10 lg:px-20 mt-20">
 
   {/* Emphasize */}
   <div className="flex flex-col md:flex-row items-center md:items-start gap-4">

@@ -89,7 +89,7 @@ const Persona2 = () => {
     <div>
         <h1 className="flex items-center justify-center text-3xl font-medium">Persona 2</h1>
            
-           <div className='py-10 flex sm:gap-30 gap-1  flex-col sm:flex-row sm:px-20 px-5'>
+           <div className='py-10 flex sm:gap-30 gap-1  flex-col sm:flex-row sm:px-20 px-8'>
             {prosona2.map((item , index)=>{
                 return(
                     <div key={index}>
