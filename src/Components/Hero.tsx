@@ -13,7 +13,7 @@ const Hero = () => {
     <div className="flex sm:flex-row px-5  flex-col justify-between items-center">
         <div className="mt-30 sm:mt-20 ml-10">
             <h1 className="bg-lime-100 flex items-center justify-center text-xl font-bold text-lime-600
-             rounded-full px-3 py-2 sm:mt-0 mt-10 -ml-6" >UI/UX Case Study</h1>
+             rounded-full px-3 py-2 sm:mt-0 mt-18 -ml-6" >UI/UX Case Study</h1>
             <h1 className="text-3xl font-bold text-lime-700 mt-8">Good Earth Builders</h1>
              <p className="text-lime-900 mt-3 text-lg">
                 Keep yourself healthy by <br /> purchasing organic milk from <br /> biotic
